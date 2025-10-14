@@ -166,7 +166,8 @@ strong {
     flex: 1;
     max-width: 33.33%;
     height: auto;
-    object-fit: contain;
+    object-fit: cover;
+    display: block;
 }
 
 .dog-img:hover {
@@ -257,10 +258,13 @@ strong {
     
     .dog-images {
         flex-direction: column;
+        gap: 0.5rem;
+        margin: 1rem 0;
     }
     
     .dog-img {
         max-width: 100%;
-        margin: 0.5rem 0;
+        width: 100%;
+        margin: 0;
     }
 }
