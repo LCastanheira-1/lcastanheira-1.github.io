@@ -2,7 +2,7 @@
 
 ## 🚀 Live Site
 
-Visit the live site at: [https://lcastanheira-1.github.io/LCastanheira-1/](https://lcastanheira-1.github.io/LCastanheira-1/)
+Visit the live site at: [https://lcastanheira-1.github.io/](https://lcastanheira-1.github.io/)
 
 ## 📁 Project Structure
 
