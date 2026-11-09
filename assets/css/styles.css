@@ -268,3 +268,88 @@ strong {
         margin: 0;
     }
 }
+
+/* Links row under the email */
+.email {
+    margin-bottom: 0.5rem;
+}
+
+.links {
+    margin-bottom: 0;
+}
+
+.links a,
+.entry a {
+    color: #4a9eff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.links a:hover,
+.entry a:hover {
+    color: #66b3ff;
+    text-decoration: underline;
+}
+
+.sep {
+    color: #555;
+    margin: 0 0.45rem;
+}
+
+/* Publications, talks and service */
+.entries {
+    list-style: none;
+    padding-left: 0;
+}
+
+.entries li {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.4rem;
+}
+
+.venue {
+    flex: 0 0 6.5rem;
+    color: #888;
+    font-size: 1rem;
+    padding-top: 0.1rem;
+}
+
+.entry {
+    flex: 1;
+    min-width: 0;
+}
+
+.entry p {
+    font-size: 1rem;
+    margin-bottom: 0.15rem;
+}
+
+.entry .entry-title {
+    font-size: 1.1rem;
+}
+
+.entry .meta {
+    color: #b0b0b0;
+}
+
+.award {
+    color: #e6b450;
+}
+
+code {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 0.92em;
+    color: #ffffff;
+}
+
+@media (max-width: 480px) {
+    .entries li {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .venue {
+        flex: none;
+    }
+}

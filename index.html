@@ -16,6 +16,7 @@
                     <h1>Lucas Castanheira</h1>
                     <p class="title">PhD Student, Carnegie Mellon University</p>
                     <p class="email"><a href="mailto:lcas@cmu.edu">lcas@cmu.edu</a></p>
+                    <p class="links"><a href="cv.pdf">CV</a><span class="sep">·</span><a href="https://scholar.google.com/citations?user=2OEEiikAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://www.linkedin.com/in/lucas-castanheira-369554381/">LinkedIn</a></p>
                 </div>
             </div>
         </header>
@@ -23,7 +24,7 @@
         <main class="main-content">
             <section class="about">
                 <h2>About</h2>
-                <p>I am a PhD student at Carnegie Mellon University advised by Theo Benson. My research focuses on <strong>systems observability</strong>. We have been using eBPF to enrich application traces and metrics with data from the underlying compute stack (e.g., kernel) to yield higher quality insights for troubleshooting.</p>
+                <p>I am a PhD student at Carnegie Mellon University advised by Theo Benson. My research focuses on <strong>systems observability</strong>. We have been using eBPF to enrich application traces and metrics with data from the underlying compute stack (e.g., kernel) to yield higher quality insights for troubleshooting. More recently, I have been working on verifying eBPF deployments (Hydra, eBPF ’26).</p>
 
                 <p>During my time at MSR I worked with Jon Mace in building an LLM-assisted tool for data integration which infers semantics of telemetry data across different schemas and uses this unified understanding to enable natural-language querying.</p>
 
@@ -37,15 +38,96 @@
                         <span id="toggleText">Show</span>
                     </button>
                     <div class="dog-images" id="dogImages" style="display: none;">
-                        <img src="assets/images/IggyGrad.jpg" alt="big" class="dog-img">
-                        <img src="assets/images/ChaosEngineering.jpg" alt="small" class="dog-img">
-                        <img src="assets/images/kirascrewdriver.jpeg" alt="kira" class="dog-img">
+                        <img src="assets/images/IggyGrad.jpg" alt="big" class="dog-img" loading="lazy">
+                        <img src="assets/images/ChaosEngineering.jpg" alt="small" class="dog-img" loading="lazy">
+                        <img src="assets/images/kirascrewdriver.jpeg" alt="kira" class="dog-img" loading="lazy">
                     </div>
                 </div>
 
 
 
             </section>
+
+            <section class="publications">
+                <h2>Publications</h2>
+                <ul class="entries">
+                    <li>
+                        <span class="venue">eBPF ’26</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>Hydra: Rich and Scalable Functional Verification of eBPF Deployments</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Theophilus A. Benson. Workshop on eBPF and Kernel Extensions, at SOSP.</p>
+                            <p class="entry-links"><a href="https://doi.org/10.1145/3837779.3838170">paper</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="venue">EuroSys ’23</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>Foxhound: Server-Grade Observability for Network-Augmented Applications</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Alberto Schaeffer-Filho, Theophilus A. Benson. European Conference on Computer Systems (EuroSys).</p>
+                            <p class="entry-links"><a href="https://doi.org/10.1145/3552326.3567502">paper</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="venue">MSc ’22</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>Tracing and Troubleshooting In-Network Computation</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>. Master’s thesis, UFRGS.</p>
+                            <p class="entry-links"><span class="award">Outstanding MSc Thesis (top 10%)</span><span class="sep">·</span><a href="https://lume.ufrgs.br/bitstream/handle/10183/250848/001153414.pdf">pdf</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="venue">ENCP ’19</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>P4-InTel: Bridging the Gap between iCF Diagnosis and Functionality</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Alberto Schaeffer-Filho, Theophilus A. Benson. Workshop on Emerging in-Network Computing Paradigms, at CoNEXT.</p>
+                            <p class="entry-links"><span class="award">Best Paper Award</span><span class="sep">·</span><a href="https://doi.org/10.1145/3359993.3366648">paper</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="venue">ICC ’19</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>FlowStalker: Comprehensive Traffic Flow Monitoring on the Data Plane using P4</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Ricardo Parizotto, Alberto Schaeffer-Filho. IEEE International Conference on Communications (ICC).</p>
+                            <p class="entry-links"><a href="https://doi.org/10.1109/ICC.2019.8761197">paper</a></p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="talks">
+                <h2>Talks</h2>
+                <ul class="entries">
+                    <li>
+                        <span class="venue">LPC ’26</span>
+                        <div class="entry">
+                            <p class="entry-title"><code>BPF_PROG_TEST_RUN</code><strong>: the hidden perils of testing</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Theophilus A. Benson. Linux Plumbers Conference, Refereed Track, Prague.</p>
+                            <p class="entry-links"><a href="https://lpc.events/event/20/contributions/2360/">abstract</a><span class="sep">·</span><a href="https://lpc.events/event/20/contributions/2360/attachments/2275/4987/eBPFBeyondVerifier_Public_LPC26.pptx">slides</a><span class="sep">·</span><a href="https://www.youtube.com/watch?v=VvgON8VJdzQ">video</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="venue">LPC ’23</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>xprobes: Hybrid User/Kernel eBPF Probes for Cross-Layer Observability</strong></p>
+                            <p class="meta"><strong>Lucas Castanheira</strong>, Theophilus A. Benson. Linux Plumbers Conference, eBPF &amp; Networking Track, Richmond, VA.</p>
+                            <p class="entry-links"><a href="https://lpc.events/event/17/contributions/1597/">abstract</a><span class="sep">·</span><a href="https://lpc.events/event/17/contributions/1597/attachments/1282/2587/xprobes%20LPC23.pdf">slides</a><span class="sep">·</span><a href="https://www.youtube.com/watch?v=p7myCfGIsrs">video</a></p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="service">
+                <h2>Service</h2>
+                <ul class="entries">
+                    <li>
+                        <span class="venue">2026</span>
+                        <div class="entry">
+                            <p class="entry-title"><strong>ACM SIGCOMM ’26</strong><span class="sep">·</span><a href="https://conferences.sigcomm.org/sigcomm/2026/tpc/">Program Committee Member</a></p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
 
             <!-- <p style="color:grey">dogs</p> -->
 <!-- 
