@@ -279,14 +279,16 @@ strong {
 }
 
 .links a,
-.entry a {
+.entry a,
+.about a {
     color: #4a9eff;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 .links a:hover,
-.entry a:hover {
+.entry a:hover,
+.about a:hover {
     color: #66b3ff;
     text-decoration: underline;
 }
